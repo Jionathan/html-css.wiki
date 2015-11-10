@@ -1,10 +1,7 @@
-<!doctype html>
-<html>
-<head>
-   <meta charset="UTF-8">
-<title>Título de la página</title>
-</head>
-<body>
 
-</body>
-</html>
+Formación de reglas CSS
+
+selector { propiedad : valor }
+
+p { color : blue; )
+
