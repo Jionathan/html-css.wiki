@@ -1,7 +1,7 @@
 1ª forma
 
 NO debe usarse
-
+```html
 <!doctype html>
 <html>
 
@@ -12,12 +12,12 @@ NO debe usarse
 Hola Mundo
 </body>
 </html>
-
+```
 
 2ª forma
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 
-
+```html
 <!doctype html>
 <html>
 
@@ -29,10 +29,10 @@ Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
 Hola Mundo
 </body>
 </html>
-
+```
 3ª forma
 Uso correcto para incrustar CSS
-
+```html
 <!doctype html>
 <html>
 
@@ -44,4 +44,4 @@ Uso correcto para incrustar CSS
 Hola Mundo
 </body>
 </html>
-
+```
