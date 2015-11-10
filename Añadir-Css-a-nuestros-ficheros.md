@@ -1,6 +1,6 @@
 # 1ª forma
 
-NO debe usarse
+**NO debe usarse**
 ```html
 <!doctype html>
 <html>
@@ -15,7 +15,7 @@ Hola Mundo
 ```
 
 # 2ª forma
-Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
+**Se usa en raras ocasiones, cuando nuestra web consta de una sola página.**
 
 ```html
 <!doctype html>
@@ -31,7 +31,7 @@ Hola Mundo
 </html>
 ```
 # 3ª forma
-Uso correcto para incrustar CSS
+**Uso correcto para incrustar CSS**
 ```html
 <!doctype html>
 <html>
